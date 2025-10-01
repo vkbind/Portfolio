@@ -1,4 +1,4 @@
-# 🌟 Ayush Jha - Portfolio Website
+# 🌟 Vikash Kumar Bind - Portfolio Website
 
 A modern, responsive portfolio website showcasing my journey as an AI/ML enthusiast, Python developer, and competitive programmer.
 
