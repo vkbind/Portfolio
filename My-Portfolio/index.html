@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vikash Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="logo">
+                <a href="#hero">Vikash Kumar Bind</a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="hover-effect">Home</a></li>
+                <li><a href="#education" class="hover-effect">Education</a></li>
+                <li><a href="#projects" class="hover-effect">Projects</a></li>
+                <li><a href="#skills" class="hover-effect">Skills</a></li>
+                <li><a href="#achievements" class="hover-effect">Achievements</a></li>
+                <li><a href="#contact" class="hover-effect">Contact</a></li>
+                <li><a href="https://drive.google.com/file/d/1Gi_unux_CspQg7vSNLzubGVHxTsj4khj/view"
+                        class="hover-effect" target="_blank">Resume</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <div id="particles-js"></div>
+        <section class="header-container">
+            <img class="profile-image" src="images\vikashimg.jpg" alt="Vikash Kumar Bind" />
+        </section>
+        <h1 id="animatedHeading" class="animated-text-container">Hello, I'm Vikash Kumar Bind</h1>
+        <p id="animatedSubtext" class="animated-text-container">  Sofware Developer <b>|</b>
+            Competitive programmer</p>
+
+        <button class="about-btn" id="aboutBtn">About Me</button>
+
+
+        <!-- About Me Sliding Panel -->
+        <div class="about-panel" id="aboutPanel">
+            <button class="close-btn" id="closeAboutBtn"><i class="fas fa-times"></i></button>
+            <h2>About Me</h2>
+            <p>I'm a passionate Information Technology student at Kamla Nehru Institute of Technology, Sultanpur, with a
+             Software development, and competitive programming. I enjoy solving complex
+                problems, building innovative projects, and continuously learning new technologies to enhance my skills.
+            </p>
+        </div>
+    </section>
+
+    <!-- Rest of your sections remain unchanged -->
+    <section class="hero3">
+        <div id="particles-js"></div>
+        <section id="education" class="education">
+            <h2>Education</h2>
+            <div class="education-cards">
+                <div class="edu-card">
+                    <div class="edu-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <div class="edu-content">
+                        <div class="edu-year">2022 - 2026</div>
+                        <h3>Kamla Nehru Institute of Technology, Sultanpur</h3>
+                        <div class="edu-degree">B.Tech - Information Technology</div>
+                        <div class="edu-gpa">
+                            <span class="gpa-label">CGPA:</span>
+                            <div class="gpa-bar">
+                                <div class="gpa-fill" style="width: 87%;">8.09</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="edu-card">
+                    <div class="edu-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="edu-content">
+                        <div class="edu-year">2018 - 2022</div>
+                        <h3>Universal Public School, Chakiya Chandauli</h3>
+                        <div class="edu-degree">High School & Intermediate</div>
+                        <div class="edu-scores">
+                            <div class="score-item">
+                                <span class="score-label">High School:</span>
+                                <div class="score-bar">
+                                    <div class="score-fill" style="width: 97.8%;">79.8%</div>
+                                </div>
+                            </div>
+                            <div class="score-item">
+                                <span class="score-label">Intermediate:</span>
+                                <div class="score-bar">
+                                    <div class="score-fill" style="width: 91.2%;">76%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <section class="hero2">
+    <section id="projects" class="projects">
+        <h2>Personal Projects</h2>
+        <div class="grid">
+           
+
+            <!-- Movie Finder Website -->
+            <div class="project">
+                <h3>Movie Finder Website</h3>
+                <img src="images/movieimg.png" alt="Movie Finder Website" class="project-image">
+                <p>Implemented user registration, login, and role-based authorization. Integrated API to fetch movie data and allow users to search and filter movies securely.</p>
+                <a href="https://jocular-frangipane-cc311e.netlify.app/" target="_blank">View Project</a>
+            </div>
+
+            <!-- Tic Tac Toe Game -->
+            <div class="project">
+                <h3>Tic Tac Toe Game</h3>
+                <img src="images/tiktokimg.png" alt="Tic Tac Toe Game" class="project-image">
+                <p>Built a browser-based Tic Tac Toe game with player vs. player mode and visual effects for win, lose, and draw scenarios.</p>
+                <a href="https://tik-tak-toe-theta-ivory.vercel.app/" target="_blank">View Project</a>
+            </div>
+
+            <!-- Weather App -->
+            <div class="project">
+                <h3>Weather App</h3>
+                <img src="images/weatherimg.png" alt="Weather App" class="project-image">
+                <p>Interactive weather application with real-time data fetching using a weather API. Users can search by city and view temperature, humidity, and weather conditions.</p>
+                <a href="https://weather-app-two-gamma-12.vercel.app/" target="_blank">View Project</a>
+            </div>
+
+            <!-- Fitness Tracker Dashboard -->
+            <div class="project">
+                <h3>Fitness Tracker Dashboard</h3>
+                <img src="images/finessimg.png" alt="Fitness Tracker Dashboard" class="project-image">
+                <p>Developed a full-stack fitness tracking application to log workouts, monitor calories burned, and analyze weekly progress with interactive charts.</p>
+                <a href="https://fitness-tracker-n652h0fxw-vikash-kumar-binds-projects.vercel.app/" target="_blank">View Project</a>
+            </div>
+        </div>
+    </section>
+</section>
+
+
+    <section class="hero4">
+        <section id="skills" class="skills">
+            <h2>Technical Skills</h2>
+            <!-- Programming Languages Section -->
+            <div class="skills-category">
+                <h3>Programming Languages</h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <img src="images/java.png" alt="Java">
+                        <p>Java</p>
+                    </div>
+                    <div class="skill-item">
+                        <img src="images/c.png" alt="C">
+                        <p>C</p>
+                    </div>
+                    <div class="skill-item">
+                        <img src="images/javascript.png" alt="JavaScript">
+                        <p>JavaScript</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Libraries Section -->
+            <div class="skills-category">
+    <h3>Libraries & Frameworks</h3>
+    <div class="skills-grid">
+        <div class="skill-item">
+            <img src="images/React.svg" alt="React">
+            <p>React</p>
+        </div>
+        <div class="skill-item">
+            <img src="images/Node.js.svg" alt="Node.js">
+            <p>Node.js</p>
+        </div>
+        <div class="skill-item">
+            <img src="images/Express.svg" alt="Express">
+            <p>Express</p>
+        </div>
+        <div class="skill-item">
+            <img src="images/MongoDB.svg" alt="MongoDB">
+            <p>MongoDB</p>
+        </div>
+    </div>
+</div>
+
+
+            <!-- Frameworks Section -->
+            <div class="skills-category">
+        <h3> Frameworks</h3>
+        <div class="skills-grid">
+        <div class="skill-item">
+            <img src="images/React.svg" alt="React">
+            <p>React</p>
+        </div>
+        <div class="skill-item">
+            <img src="images/Angular.svg" alt="Angular">
+            <p>Angular</p>
+        </div>
+        <div class="skill-item">
+            <img src="images/Vue.js.svg" alt="Vue.js">
+            <p>Vue.js</p>
+        </div>
+        <div class="skill-item">
+            <img src="images/Node.js.svg" alt="Node.js">
+            <p>Node.js</p>
+        </div>
+        <div class="skill-item">
+            <img src="images/Express.svg" alt="Express">
+            <p>Express</p>
+        </div>
+    </div>
+</div>
+
+
+            <!-- Data Analysis Tools Section -->
+            <div class="skills-category">
+    <h3>MERN Stack Data Analytics Tools</h3>
+    <div class="skills-grid">
+        <div class="skill-item">
+            <img src="images/MongoDB.svg" alt="MongoDB Aggregation">
+            <p>MongoDB Aggre</p>
+        </div>
+        <div class="skill-item">
+            <img src="images/Node.js.svg" alt="Node.js+Express">
+            <p>Node.js+Express</p>
+        </div>
+    </div>
+</div>
+
+
+            <!-- Developer Tools Section -->
+             <div class="skills-category">
+    <h3>Developer Tools</h3>
+    <div class="skills-grid">
+        <div class="skill-item">
+            <img src="images/OIP.jpeg" alt="VS Code">
+            <p>VS Code</p>
+        </div>
+        <div class="skill-item">
+            <img src="images/OIP (1).jpeg" alt="Postman">
+            <p>Postman</p>
+        </div>
+        <div class="skill-item">
+            <img src="images/OIP (2).jpeg" alt="Heroku / Netlify">
+            <p> Netlify</p>
+        </div>
+    </div>
+</div>
+
+            </section>
+        </section>
+
+        <section class="hero5">
+            <section id="profiles" class="profiles">
+                <h2>Coding profiles</h2>
+                <ul>
+                <li>
+                    <a href="https://www.codechef.com/users/grand_otters" target="_blank">
+                        <img src="images/codecheficon.png"
+                            alt="CodeChef" style="width: 60px; height: 60px;">
+                    </a>
+                    CodeChef
+                </li>
+                
+                <li>
+                    <a href="https://leetcode.com/u/G9zbE90bjF//" target="_blank">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png"
+                            alt="LeetCode" style="width: 60px; height: 60px;">
+                    </a>
+                    Leetcode
+                </li>
+            </ul>
+        </section>
+    </section>
+
+
+
+    <section class="hero6">
+        <section id="achievements" class="achievements">
+            <h2>Achievements</h2>
+            <ul>
+                
+                
+               
+                <li> <h3>CodeChef:</h3> Earned a 2-star rating with a Highest Rating of 1580. Achieved 1500th place out of 3,500+ participants in CodeChef Starters 143 Division 3(Rated).</li>
+                <li><h3>LeetCode:</h3> Reached a Top Rating of 1714 and secured 3327th place out of 19,000+ participants in
+                    leetcode Weekly
+                    Contest 430.</li>
+                <li>Solved over 1000+ problems on various problems on various platforms such as codechef, leetcode and
+                    coding ninjas.</li>
+
+            </ul>
+        </section>
+    </section>
+
+    <section class="hero7">
+        <section id="contact" class="contact">
+            <h2>Contact Me</h2>
+            <form>
+                <input type="text" id="name" name="name" placeholder="Your Full Name" required>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                <input type="number" id="number" name="number" placeholder="Your Contact no." required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </section>
+
+    <footer>
+        <p>© 2025 Vikash Kumar Bind. All Rights Reserved.</p>
+        <div class="social-icons">
+
+            <a href="https://x.com/" target="_blank"><img src="images/twitter-icon.svg" alt="Twitter" /></a>
+            <a href="https://www.linkedin.com/in/vikash-kumar-bind-44bb83275/" target="_blank"><img src="images/linkedin-icon.svg"
+                    alt="Linkedin" /></a>
+            <a href="https://github.com/vkbind" target="_blank"><img src="images/github-icon.svg"
+                    alt="GitHub" /></a>
+        </div>
+    </footer>
+
+    <div class="fab" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
