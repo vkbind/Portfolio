@@ -43,9 +43,7 @@ portfolio/
 - **🏆 Achievements** - Competitive programming accomplishments
 - **📞 Contact** - Get in touch form
 
-## 🔗 Live Demo
 
-Visit the live portfolio: [https://mysteriouscoder610.github.io/My-Portfolio---Ayush-Jha/]
 
 ## 📊 Highlights
 
@@ -54,4 +52,4 @@ Visit the live portfolio: [https://mysteriouscoder610.github.io/My-Portfolio---A
 
 ---
 
-**Built with ❤️ by Ayush Jha** | © 2025 All Rights Reserved
+**Built with ❤️ by Vikash Kumar Bind** | © 2025 All Rights Reserved
